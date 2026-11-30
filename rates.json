@@ -1,20 +1,20 @@
 {
-  "updated_at": 1796077823436,
+  "updated_at": 1796079627466,
   "rates": {
-    "usdt": 1049.05,
-    "usdt_min": 1046.25,
+    "usdt": 1055.0,
+    "usdt_min": 1052.5,
     "usdt_max": 1110.0,
     "usd": 930.0032,
     "eur": 1012.5130839,
     "usdt_banks": {
-      "Mercantil": 1044.055,
-      "PagoMovil": 1039.455,
-      "Banesco": 1046.328,
-      "Provincial": 1047.302,
-      "BancoDeVenezuela": 1046.185,
-      "BNC": 1041.55,
-      "Bancamiga": 1040.315,
-      "BancoDelTesoro": 1038.9255
+      "Mercantil": 1052.15,
+      "PagoMovil": 1048.85,
+      "Banesco": 1051.3005,
+      "Provincial": 1053.6505,
+      "BancoDeVenezuela": 1051.5055,
+      "BNC": 1044.6,
+      "Bancamiga": 1047.85,
+      "BancoDelTesoro": 1044.0
     }
   },
   "sources": {
@@ -31,9 +31,9 @@
       "BANK",
       "BBVABank",
       "BDDT",
-      "BNCBancoNacional",
       "BancoDeVenezuela",
       "Banesco",
+      "Mercantil",
       "PagoMovil",
       "Provincial",
       "RecargaPines"
