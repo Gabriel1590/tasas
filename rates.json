@@ -1,20 +1,20 @@
 {
-  "updated_at": 1796142625544,
+  "updated_at": 1796144429350,
   "rates": {
-    "usdt": 1066.5005,
-    "usdt_min": 1063.0,
+    "usdt": 1067.0,
+    "usdt_min": 1065.001,
     "usdt_max": 1091.0,
     "usd": 930.0032,
     "eur": 1012.5130839,
     "usdt_banks": {
-      "Mercantil": 1060.0,
-      "PagoMovil": 1055.275,
-      "Banesco": 1062.7005,
-      "Provincial": 1064.54,
-      "BancoDeVenezuela": 1057.201,
-      "BNC": 1054.0005,
-      "Bancamiga": 1057.775,
-      "BancoDelTesoro": 1052.715
+      "Mercantil": 1065.0,
+      "PagoMovil": 1060.0,
+      "Banesco": 1064.76,
+      "Provincial": 1065.725,
+      "BancoDeVenezuela": 1061.5505,
+      "BNC": 1059.775,
+      "Bancamiga": 1060.0045,
+      "BancoDelTesoro": 1058.29
     }
   },
   "sources": {
@@ -30,8 +30,8 @@
     "binance_methods_seen": [
       "BANK",
       "BBVABank",
-      "Bancamiga",
       "BancoDeVenezuela",
+      "BancoPlaza",
       "Banesco",
       "Mercantil",
       "PagoMovil",
