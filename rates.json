@@ -1,19 +1,19 @@
 {
-  "updated_at": 1796189422589,
+  "updated_at": 1796191229754,
   "rates": {
-    "usdt": 1066.505,
-    "usdt_min": 1063.628,
+    "usdt": 1066.0055,
+    "usdt_min": 1063.0,
     "usdt_max": 1092.0,
     "usd": 932.0864,
     "eur": 1012.29243472,
     "usdt_banks": {
-      "Mercantil": 1061.195,
-      "PagoMovil": 1060.125,
-      "Banesco": 1065.503,
+      "Mercantil": 1060.3,
+      "PagoMovil": 1060.19,
+      "Banesco": 1064.8115,
       "Provincial": 1062.0,
-      "BancoDeVenezuela": 1061.0055,
-      "BNC": 1059.964,
-      "Bancamiga": 1060.3,
+      "BancoDeVenezuela": 1060.303,
+      "BNC": 1059.979,
+      "Bancamiga": 1060.115,
       "BancoDelTesoro": 1053.7775
     }
   },
@@ -29,6 +29,7 @@
     "bcv_snippet": "dolar\" class=\"col-sm-12 col-xs-12 \"> <div class=\"field-content\" > <div class=\"row recuadrotsmc\"> <div class=\"col-sm-6 col-xs-6\"> <img src=\"/sites/default/files/dollar-04_2.png\" class=\"icono_bss_blanco1\" style=\"margin-left: 10px;\"> <span style=\"display: inline; margin-left: 15px;\"> USD</span> </div> <div class=",
     "binance_methods_seen": [
       "BANK",
+      "BBVABank",
       "Bancamiga",
       "BancoDeVenezuela",
       "BancoVeneCredit",
