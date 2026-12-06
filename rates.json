@@ -1,20 +1,20 @@
 {
-  "updated_at": 1796567421807,
+  "updated_at": 1796569230713,
   "rates": {
-    "usdt": 1088.35,
-    "usdt_min": 1087.11,
+    "usdt": 1088.0,
+    "usdt_min": 1086.4,
     "usdt_max": 1110.0,
     "usd": 936.3518,
     "eur": 1013.25437333,
     "usdt_banks": {
-      "Mercantil": 1087.0,
-      "PagoMovil": 1081.75,
-      "Banesco": 1086.4035,
-      "Provincial": 1084.895,
-      "BancoDeVenezuela": 1086.625,
-      "BNC": 1081.505,
-      "Bancamiga": 1087.775,
-      "BancoDelTesoro": 1081.505
+      "Mercantil": 1085.11,
+      "PagoMovil": 1081.4015,
+      "Banesco": 1085.65,
+      "Provincial": 1084.1,
+      "BancoDeVenezuela": 1086.16,
+      "BNC": 1081.828,
+      "Bancamiga": 1087.55,
+      "BancoDelTesoro": 1081.8015
     }
   },
   "sources": {
@@ -30,12 +30,10 @@
     "binance_methods_seen": [
       "BANK",
       "BBVABank",
-      "BNCBancoNacional",
       "Bancamiga",
       "BancoDeVenezuela",
       "Banesco",
       "Mercantil",
-      "N58",
       "Provincial",
       "RecargaPines"
     ]
