@@ -1,20 +1,20 @@
 {
-  "updated_at": 1798250445495,
+  "updated_at": 1798252225913,
   "rates": {
-    "usdt": 1117.55,
-    "usdt_min": 1116.002,
-    "usdt_max": 1118.11,
+    "usdt": 1117.25,
+    "usdt_min": 1115.937,
+    "usdt_max": 1119.0,
     "usd": 949.2226,
     "eur": 1012.83000642,
     "usdt_banks": {
-      "Mercantil": 1115.35,
-      "PagoMovil": 1112.5,
-      "Banesco": 1117.1655,
-      "Provincial": 1114.8,
-      "BancoDeVenezuela": 1116.0,
-      "BNC": 1114.1255,
-      "Bancamiga": 1114.997,
-      "BancoDelTesoro": 1110.0
+      "Mercantil": 1115.0,
+      "PagoMovil": 1112.8055,
+      "Banesco": 1116.31,
+      "Provincial": 1114.905,
+      "BancoDeVenezuela": 1115.3795,
+      "BNC": 1113.5355,
+      "Bancamiga": 1112.8,
+      "BancoDelTesoro": 1110.202
     }
   },
   "sources": {
@@ -28,11 +28,11 @@
     "bcv_title": "Banco Central de Venezuela |",
     "bcv_snippet": "dolar\" class=\"col-sm-12 col-xs-12 \"> <div class=\"field-content\" > <div class=\"row recuadrotsmc\"> <div class=\"col-sm-6 col-xs-6\"> <img src=\"/sites/default/files/dollar-04_2.png\" class=\"icono_bss_blanco1\" style=\"margin-left: 10px;\"> <span style=\"display: inline; margin-left: 15px;\"> USD</span> </div> <div class=",
     "binance_methods_seen": [
-      "BANK",
       "BNCBancoNacional",
-      "BancoDeVenezuela",
+      "Bancamiga",
+      "BancoDelTesoro",
       "Banesco",
-      "PagoMovil"
+      "Mercantil"
     ]
   }
 }
